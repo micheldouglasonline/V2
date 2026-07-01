@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://micheldouglasonline.github.io/v2/sitemap.xml
